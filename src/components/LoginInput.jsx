@@ -3,7 +3,8 @@ import { LoginContext } from "../context/LoginContext";
 import data from "../data.json";
 
 const LoginInput = () => {
-  const { loginstate } = useContext(LoginContext);
+  const { loginstate, setlogin, expense, setExpense } =
+    useContext(LoginContext);
   const [password, setPassword] = useState("");
 
   const handleChange = (e) => {
@@ -11,6 +12,8 @@ const LoginInput = () => {
   };
 
   const handleLogin = () => {
+    console.log("data of users");
+    console.log(expense);
     // Check if password matches any user in the JSON
     const matchedUser = data.users.find((user) => user.password === password);
 
