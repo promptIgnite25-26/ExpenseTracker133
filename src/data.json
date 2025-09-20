@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "name": "Arif",
+      "email": "arif@example.com",
+      "password": "1234",
+      "expenses": [
+        {
+          "monthYear": "2025-9",
+          "items": [
+            {
+              "date": "20/09/2025",
+              "description": "Weekly grocery run",
+              "category": "groceries",
+              "amount": 50.5
+            },
+            {
+              "date": "18/09/2025",
+              "description": "Bus ticket",
+              "category": "transportation",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "monthYear": "2025-8",
+          "items": [
+            {
+              "date": "05/08/2025",
+              "description": "Movie night",
+              "category": "entertainment",
+              "amount": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "John",
+      "email": "john@example.com",
+      "password": "abcd",
+      "expenses": [
+        {
+          "monthYear": "2025-9",
+          "items": [
+            {
+              "date": "10/09/2025",
+              "description": "Rent",
+              "category": "rent",
+              "amount": 500
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

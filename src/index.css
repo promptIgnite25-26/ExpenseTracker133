@@ -1,0 +1,442 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Cabin:ital,wght@0,400..700;1,400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Grechen+Fuemen&family=Jaro:opsz@6..72&family=Lacquer&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Piedra&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0px;
+
+  margin: 0px;
+}
+
+:root {
+  --logosize: 2vw;
+  --mainTranslate: 1.1vw;
+}
+
+.logo-heading {
+  font-family: "Anton", sans-serif;
+  font-size: 1.8vw;
+
+  animation: filling 2.5s ease 0s forwards;
+  color: white;
+}
+
+.leftsection {
+  margin: 50px;
+  border-radius: 14px;
+  background: white;
+  width: 50%;
+  /* height: 100%; */
+  /* background-color: red; */
+  border: 1px solid black;
+}
+
+@keyframes filling {
+  to {
+    color: #000;
+  }
+}
+
+/* Animate fill (left-to-right reveal) */
+/* text.fill {
+  fill: #000;
+  stroke: none;
+  clip-path: inset(100px 100% 50% 100px);
+  animation: fill 5s linear forwards;
+  animation-delay: 5s; 
+} */
+
+/* @keyframes fill {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+} */
+
+.login-maincont {
+  background-color: black;
+}
+.cube-wrap {
+  width: var(--logosize);
+  height: var(--logosize);
+  perspective: 800px; /* gives depth */
+  /* margin: 0 50px; */
+  margin-right: 2vw;
+
+  cursor: pointer;
+}
+
+.cube {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: rotate 6s linear infinite;
+}
+
+.face {
+  position: absolute;
+  width: var(--logosize);
+  height: var(--logosize);
+  background: rgb(0, 0, 0);
+  opacity: 0.9;
+  border: 2px solid white;
+}
+
+/* Position faces in 3D */
+.front {
+  transform: translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+.back {
+  transform: rotateY(180deg) translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+.left {
+  transform: rotateY(-90deg) translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+.right {
+  transform: rotateY(90deg) translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+.top {
+  transform: rotateX(90deg) translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+.bottom {
+  transform: rotateX(-90deg) translateZ(var(--mainTranslate));
+  transition: all 0.2s;
+}
+
+.cube-wrap:hover .back {
+  transform: rotateY(180deg) translateZ(1.5vw);
+}
+.cube-wrap:hover .right {
+  transform: rotateY(90deg) translateZ(1.5vw);
+}
+.cube-wrap:hover .bottom {
+  transform: rotateX(-90deg) translateZ(1.5vw);
+}
+.cube-wrap:hover .top {
+  transform: rotateX(90deg) translateZ(var(--mainTranslate));
+}
+.cube-wrap:hover .left {
+  transform: rotateY(-90deg) translateZ(1.5vw);
+}
+.cube-wrap:hover .front {
+  transform: translateZ(1.5vw);
+}
+
+@keyframes rotate {
+  from {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+/* HEADER ======================== */
+
+header {
+  /* padding-top: 20px; */
+  padding: 0.9vw;
+  padding-top: 1.1vw;
+  /* background: rgba(155, 155, 155, 0.226); */
+  display: flex;
+  align-items: center;
+}
+
+/* LOGIN PAGE SECTION ------------------- */
+
+.login-maincont {
+  display: flex;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.loginsection {
+  width: 50%;
+  /* height: 100%; */
+  /* background-color: red; */
+  border: 1px solid black;
+}
+
+.greetcont {
+  width: 100%;
+  /* margin-top: %; */
+  overflow: hidden;
+  padding: 2vw;
+}
+
+.greetcont svg {
+  width: 20vw;
+  fill: white;
+}
+
+.greetcont svg path {
+  fill: none;
+  stroke: black;
+  stroke-width: 6;
+  stroke-dasharray: 100;
+  /* stroke-dashoffset: 500; */
+}
+
+.main-inputcont {
+  display: flex;
+  /* width: fit-content; */
+  margin: auto;
+  margin-top: 6vw;
+  flex-direction: column;
+  /* align-items: start; */
+  /* justify-content: center; */
+  padding: 10px;
+  padding-bottom: 100px;
+  width: 280px;
+  box-shadow: -3px -3px 7px #ffffff73, 2px 2px 5px rgba(94, 104, 121, 0.288);
+}
+
+.main-inputcont input {
+  margin-bottom: 5px;
+  /* width: 100%; */
+  border: none;
+  background: #dde1e7;
+  color: black;
+  font-family: sans-serif;
+  box-shadow: inset 2px 2px 5px #babecc, inset -5px -5px 10px #ffffff73;
+  font-size: 14px;
+  /* width: 100%; */
+  padding: 17px;
+  border-radius: 10px;
+  outline: none;
+}
+
+.main-inputcont input:focus {
+  background-color: white;
+}
+.main-inputcont button {
+  margin-top: 30px;
+  background: #dde1e7;
+  box-shadow: 2px 2px 5px #babecc, -5px -5px 10px #ffffff73;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: bold;
+  outline: none;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+}
+
+.main-inputcont button:hover {
+  color: #000000;
+  box-shadow: inset 2px 2px 5px #babecc, inset -5px -5px 10px #ffffff73;
+}
+
+.rightsection {
+  position: relative;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  /* box-shadow: 2px 2px 50px black; */
+  background: black;
+}
+
+.bottoncartoon {
+  position: absolute;
+  width: 90%;
+  bottom: 0px;
+  filter: invert(70%);
+  left: 0;
+}
+
+.rightsection svg {
+  position: absolute;
+  width: 40vw;
+  height: 10vw;
+  top: 5vw;
+  left: 30px;
+}
+
+.rightsection svg path {
+  fill: white;
+}
+.loginright button {
+  position: absolute;
+  top: 24vw;
+  background: #dde1e7;
+  box-shadow: 2px 2px 5px #babecc, -5px -5px 10px #ffffff73;
+  padding: 0.6vw;
+  text-align: center;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  outline: none;
+  width: 10vw;
+  left: 2.3vw;
+  cursor: pointer;
+  border: none;
+}
+
+.loginright button:hover {
+  color: #000000;
+  box-shadow: inset 2px 2px 5px #5b5b5c, inset -5px -5px 10px #ffffff73;
+}
+
+.loginright .logintext {
+  width: 42vw;
+  position: absolute;
+  top: 3vw;
+}
+
+.bottomimg-cont {
+  position: relative;
+  /* bottom: 0px; */
+  /* background-color: red; */
+  width: 40vw;
+  height: 10vw;
+}
+
+.bottomimg-cont .bimg {
+  position: absolute;
+  filter: invert(100%);
+  /* width: 100px; */
+  /* bottom: 3.2vw; */
+  /* margin: 50px; */
+  /* top: -550px; */
+}
+
+@keyframes monitor {
+  from {
+    bottom: 10vw;
+  }
+
+  to {
+    bottom: 11vw;
+  }
+}
+
+@keyframes shakeToy {
+  0% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(10deg);
+  }
+  20% {
+    transform: rotate(-10deg);
+  }
+  30% {
+    transform: rotate(8deg);
+  }
+  40% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+
+  /* wait (no movement) */
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes pulseSize {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.8);
+  } /* smaller */
+  100% {
+    transform: scale(1);
+  } /* back to normal */
+}
+
+@keyframes cartMove {
+  0% {
+    transform: translateX(-70vw); /* start far left */
+  }
+
+  60% {
+    transform: translateX(0); /* reaches position */
+  }
+
+  /* stumble effect */
+  70% {
+    transform: translateX(-15px);
+  }
+  80% {
+    transform: translateX(8px);
+  }
+  90% {
+    transform: translateX(-5px);
+  }
+  92% {
+    transform: translateX(0); /* settle */
+  }
+
+  /* Wait here for ~2 seconds */
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatHover {
+  0% {
+    transform: translateY(-10px); /* move a little up */
+  }
+  50% {
+    transform: translateY(10px); /* move a little down */
+  }
+  100% {
+    transform: translateY(-10px); /* move a little up */
+  }
+}
+.b1 {
+}
+.b2 {
+  right: 5.5vw;
+  width: 1.7vw;
+  animation: pulseSize 1.5s ease-in-out infinite;
+}
+.b3 {
+  right: 15vw;
+  width: 3vw;
+  bottom: 5vw;
+  /* animation: floatHover 5s ease-out infinite; */
+  /* animation-delay: 1s; */
+}
+.b4 {
+}
+.b5 {
+  right: 10vw;
+  width: 5.5vw;
+  bottom: 5vw;
+  animation: shakeToy 2s ease-in-out infinite;
+}
+.b7 {
+  right: 3vw;
+  width: 6vw;
+  bottom: 11vw;
+  animation: monitor 2s ease-in-out infinite alternate-reverse;
+}
+.b8 {
+  right: 1vw;
+  width: 3.8vw;
+}
+.b9 {
+  left: 21vw;
+  /* top: unset; */
+  width: 3.5vw;
+  bottom: 7.5vw;
+  animation: floatHover 5s ease-out infinite;
+}
+.b6 {
+  right: 19vw;
+  width: 5vw;
+  bottom: 5vw;
+  animation: cartMove 5s ease-out infinite;
+}
